@@ -1,0 +1,1 @@
+For More Help please visit: https://www.dokuwiki.org/plugin:pagedirection
